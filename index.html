@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Perfect refresh rate FPS</title>
+    
+    
+  <link rel="stylesheet" crossorigin href="./index.css"><script type="module" crossorigin src="./index.js"></script></head>
+  <body>
+    <canvas></canvas>
+    <canvas id="sheet"></canvas>
+    <canvas id="label"></canvas>
+    <form>
+      <h1>Perfect refresh rate FPS</h1>
+      <label>
+        Sensitivity
+        <span>
+          <input id="distance" type="number" step="0.0001" required />
+          cm/360
+        </span>
+      </label>
+      <label>
+        Mouse
+        <span>
+          <input id="resolution" type="number" step="1" required />
+          DPI
+        </span>
+      </label>
+      <label>
+        Field of view
+        <span>
+          <input id="field" type="number" step="0.1" required />
+          ° across at 16:9
+        </span>
+      </label>
+      <button type="submit">Play</button>
+      <output id="message"></output>
+    </form>
+    <output id="failure"></output>
+  </body>
+</html>
